@@ -46,8 +46,8 @@ Nie trzeba nic instalowac pipem, wystarczy wgrac firmware MicroPython i skrypt.
 
 #### Dioda LED (sygnal pomiaru)
 
-- Anoda (dluzsza nozka) → rezystor 220–330 R → GP14  
-- Katoda (krotsza nozka) → GND
+- Anoda → rezystor 220–330 R → GP14  
+- Katoda → GND
 
 #### Modul HC-12
 
